@@ -1,0 +1,36 @@
+movieId,title,genres,year
+1,The Shawshank Redemption,Drama,1994
+2,The Godfather,Crime|Drama,1972
+3,The Dark Knight,Action|Crime,2008
+4,Pulp Fiction,Crime|Thriller,1994
+5,The Lord of the Rings: The Fellowship of the Ring,Adventure|Fantasy,2001
+6,The Lord of the Rings: The Return of the King,Adventure|Fantasy,2003
+7,The Lord of the Rings: The Two Towers,Adventure|Fantasy,2002
+8,Inception,Sci-Fi|Thriller,2010
+9,Fight Club,Drama|Thriller,1999
+10,Forrest Gump,Drama|Romance,1994
+11,The Matrix,Sci-Fi|Action,1999
+12,The Matrix Reloaded,Sci-Fi|Action,2003
+13,Toy Story,Animation|Family,1995
+14,Toy Story 3,Animation|Family,2010
+15,Finding Nemo,Animation|Family,2003
+16,Up,Animation|Family,2009
+17,The Lion King,Animation|Family,1994
+18,Interstellar,Sci-Fi|Drama,2014
+19,Gladiator,Action|Drama,2000
+20,Titanic,Drama|Romance,1997
+21,The Social Network,Drama,2010
+22,Whiplash,Drama,2014
+23,La La Land,Romance|Music,2016
+24,Mad Max: Fury Road,Action|Sci-Fi,2015
+25,Inside Out,Animation|Family,2015
+26,Coco,Animation|Family,2017
+27,Guardians of the Galaxy,Action|Comedy,2014
+28,Spider-Man: Into the Spider-Verse,Animation|Action,2018
+29,Parasite,Thriller|Drama,2019
+30,Joker,Crime|Drama,2019
+31,The Avengers,Action|Adventure,2012
+32,Avengers: Infinity War,Action|Adventure,2018
+33,Avengers: Endgame,Action|Adventure,2019
+34,Star Wars: A New Hope,Sci-Fi|Adventure,1977
+35,Star Wars: The Empire Strikes Back,Sci-Fi|Adventure,1980
